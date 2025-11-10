@@ -1,0 +1,22 @@
+# Виртуальное окружение
+.venv/
+venv/
+
+# Кеши Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Кеш pytest
+.pytest_cache/
+
+# IDE и редакторы
+.idea/
+.vscode/
+.DS_Store
+
+# Логи, временные файлы
+*.log
+*.tmp
